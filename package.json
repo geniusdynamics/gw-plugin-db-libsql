@@ -20,7 +20,7 @@
 		"repository": "coworkinc/plugin-db-libsql"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*",
+		"@genius/workspace-plugin-sdk": "*",
 		"@libsql/client": "^0.18.0"
 	},
 	"license": "MIT"
